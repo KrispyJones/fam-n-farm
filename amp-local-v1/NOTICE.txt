@@ -1,0 +1,7 @@
+Fam N' Farm local English pack
+Transformers.js 2.17.2 (Xenova), Apache-2.0, https://github.com/huggingface/transformers.js
+ONNX Runtime Web (Microsoft), MIT, see ONNX-LICENSE.txt
+Quantized MiniLM-L6-v2, Apache-2.0, https://huggingface.co/Xenova/all-MiniLM-L6-v2/tree/751bff37182d3f1213fa05d7196b954e230abad9
+Quantized Whisper Tiny English, Apache-2.0, https://huggingface.co/Xenova/whisper-tiny.en/tree/79fb389fc764e7c395bd330e9531d9d32ada7049
+Whisper (OpenAI), MIT, see WHISPER-LICENSE.txt
+Unmodified model and library assets. Apache-2.0 terms in LICENSE.
